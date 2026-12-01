@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "印刷设备招投标商机查询"
+display_name_en: "Printing Equipment Tender Opportunity Search"
+short_description: "印刷设备招中标首页快查，核验印刷方式、幅面色组、印前印后工序与安装验收"
+description: "查询印刷机、胶印机、数码印刷机、柔凹印与丝网标签印刷设备、CTP制版及模切、烫金、覆膜、折页、装订、糊盒等印后设备的招中标线索，覆盖整机、成套生产线、印后配套、零部件、改造维保和二手设备。默认全国近30天第1页，按需核验印刷方式、幅面色组、速度产能、承印材料、套准与色彩管理、干燥固化、自动化联动、安装场地、调试验收及价格口径；区分设备采购与印刷服务、办公打印机及耗材采购，不把单独采购纸张油墨、3D打印或纯印刷管理系统默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $printing-equipment-tender-opportunity-query 查询印刷设备招投标商机，默认全国近30天第1页，按需核验印刷方式、幅面色组、印前印后工序、安装场地和调试验收。"
+examples_zh:
+- "查询广东近30天印刷设备招投标商机，先展示第1页，按胶印、数码、柔凹印、标签与印后设备分类。"
+- "核验我提供的胶印机采购公告，整理印刷方式、幅面色组、速度产能、承印材料、套准与色彩管理、安装场地、调试验收和价格口径。"
+- "分析印刷设备招中标情况，未指定时间时默认近6个月，区分整机、印后配套、制版设备、零部件、改造维保和二手设备，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find printing equipment tender opportunities in Guangdong from the past 30 days, starting with page one and grouping offset, digital, flexo or gravure, label, and post-press equipment."
+- "Check my offset press procurement notice for printing method, format and color units, speed and throughput, substrates, registration and color management, installation site, commissioning, acceptance, and price basis."
+- "Analyze printing equipment tenders and awards, defaulting to the past six calendar months when unspecified, separating complete machines, post-press units, platemaking equipment, parts, retrofit or maintenance, and used equipment while disclosing sample and amount-comparability limits."
+interface:
+  display_name: "印刷设备招投标商机查询"
+  short_description: "印刷设备招中标首页快查，核验印刷方式、幅面色组、印前印后工序与安装验收"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $printing-equipment-tender-opportunity-query 查询印刷设备招投标商机，默认全国近30天第1页，按需核验印刷方式、幅面色组、印前印后工序、安装场地和调试验收。"
